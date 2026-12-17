@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>FIVET RESTO Online</title>
+    <!-- CSS Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+        /* Perbesar tampilan khusus layar desktop */
+        @media (min-width: 992px) {
+            html { font-size: 20px; }
+            header { min-height: 75vh; display: flex; align-items: center; }
+            .card-body { padding: 3rem 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">FIVET RESTO</a>
+            <a class="btn btn-outline-light btn-sm" href="#menu">Menu</a>
+        </div>
+    </nav>
+
+    <!-- Hero section -->
+    <header class="bg-danger text-white text-center py-5">
+        <div class="container py-4">
+            <h1 class="display-4 fw-bold">Welcome in FIVET RESTO Online</h1>
+            <p class="lead">Gratis choco blast setiap pemesanan &gt; Rp 50.000</p>
+            <a href="#menu" class="btn btn-light btn-lg">Lihat Menu</a>
+        </div>
+    </header>
+
+    <!-- Card dalam grid: 1 kolom di HP, 3 kolom di layar lebar -->
+    <main class="container py-5" id="menu">
+        <h2 class="text-center mb-4">Menu Kami</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 text-center">
+                    <div class="card-body">
+                        <h5 class="card-title">Appetizer</h5>
+                        <p class="card-text">Zuppa Soup dan Pancake</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 text-center">
+                    <div class="card-body">
+                        <h5 class="card-title">Main Course</h5>
+                        <p class="card-text">Beef Steak dan Fried Chicken</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 text-center">
+                    <div class="card-body">
+                        <h5 class="card-title">Dessert</h5>
+                        <p class="card-text">Puding cokelat, cokelat-stroberi, dan vanila</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-3">
+        <div class="container">
+            <p class="mb-1">Terima kasih atas kunjungan Anda.</p>
+            <small>&copy; 2026 FIVET RESTO Online</small>
+        </div>
+    </footer>
+
+</body>
+</html>
